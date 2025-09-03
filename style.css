@@ -1,0 +1,122 @@
+body {
+    margin: 0; /* Supprimer marges par défaut */
+    font-family: Arial, sans-serif; /* Police simple */
+    background-color: rgb(245, 245, 245); /* Couleur claire de fond */
+    color: rgb(30, 30, 30); /* Couleur du texte */
+}
+
+/* Header */
+header {
+    background-color: rgb(0, 102, 204); /* Bleu principal */
+    color: white; /* Texte blanc */
+    padding: 15px; /* Espacement */
+    display: flex; /* Alignement horizontal */
+    justify-content: space-between; /* Séparer logo et menu */
+    align-items: center; /* Centrer verticalement */
+}
+
+header h1 {
+    margin: 0; 
+}
+
+nav ul {
+    list-style: none; /* Enlever puces */
+    display: flex; /* Menu horizontal */
+    margin: 0; 
+    padding: 0; 
+}
+
+nav li {
+    margin: 0 10px; 
+}
+
+nav a {
+    color: white; /* Texte blanc */
+    text-decoration: none; /* Supprimer soulignement */
+    font-weight: bold; /* Mettre en gras */
+    letter-spacing: 2px; /*Espacement entre les lettres*/
+}
+
+/* Section Produits */
+main {
+    padding: 20px;
+    text-align: center; /* Centrer les titres */
+}
+
+main h2 {
+    color: rgb(0, 102, 204); /* Bleu */
+    margin-bottom: 20px; /* Espacement sous le titre */
+}
+
+/* Style des produits */
+main div {
+    background-color: white; /* Fond blanc */
+    border: 1px solid rgb(200, 200, 200); /* Bordure grise */
+    border-radius: 8px; /* Coins arrondis */
+    padding: 15px; 
+    margin: 10px; 
+    display: inline-block; /* Produits alignés */
+    width: 220px; /* Taille fixe */
+    vertical-align: top; /* Alignement haut */
+    box-shadow: 0 2px 5px black; /* Ombre légère */
+}
+
+main img {
+    max-width: 100%; /* Image responsive */
+    border-radius: 5px; /* Coins arrondis */
+}
+
+button {
+    background-color: rgb(0, 102, 204); /* Bleu */
+    color: white; /* Texte blanc */
+    border: none; /* Pas de bordure */
+    padding: 10px 15px; 
+    border-radius: 5px; /* Coins arrondis */
+    cursor: pointer; /* Curseur clic */
+    margin-top: 10px; 
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: rgb(0, 80, 160); /* Effet survol */
+}
+
+/* Footer */
+footer {
+    background-color: rgb(30, 30, 30); /* Noir/gris foncé */
+    color: white; /* Texte blanc */
+    text-align: center; /* Centrer le texte */
+    padding: 20px; 
+    margin-top: 20px; /* Espacement avant footer */
+}
+
+/* Style des infos de contact */
+.contact-info {
+    margin-top: 10px; 
+}
+
+.contact-info p {
+    margin: 5px 0; 
+    font-size: 14px; /* Taille plus petite */
+}
+
+.contact-info i {
+    margin-right: 8px; /* Espacement entre icône et texte */
+    color: rgb(0, 102, 204); /* Icônes en bleu */
+}
+
+/* Styles pour petits écrans (tablettes et mobiles) */
+@media (max-width: 768px) {
+    main div {
+        width: 100%; /* Chaque carte produit prend toute la largeur de l'écran */
+        display: block; /* Les produits s'empilent verticalement au lieu d'être côte à côte */
+    }
+
+    nav ul {
+        flex-direction: column; /* Le menu de navigation devient vertical */
+    }
+
+    nav li {
+        margin: 5px 0; /* Espacement entre chaque lien du menu vertical pour une meilleure lisibilité */
+    }
+}
